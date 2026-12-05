@@ -43,5 +43,3 @@ This repository contains no ROM and no generated game code. Non-commercial use o
 ## Credits
 
 Built on segagenesisrecomp by mstan and contributors (PolyForm Noncommercial 1.0.0).
-
-Window icon used in the author's local build by [ZeroGrandark](https://www.steamgriddb.com/profile/76561198970188837) (SteamGridDB). The icon is not included in this repository.
