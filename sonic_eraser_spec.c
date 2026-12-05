@@ -54,7 +54,7 @@ static void sonic_eraser_call_hblank(void)
 
 const GameSpec g_game_spec = {
 
-    .display_name = "SegaNet Game",
+    .display_name = "Sonic Eraser",
     .short_name = "SegaNet",
 
     /* Identidad de la ROM */
