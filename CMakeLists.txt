@@ -108,9 +108,3 @@ genesisrecomp_runner_target(SonicEraserRecomp)
 set_target_properties(SonicEraserRecomp PROPERTIES
     OUTPUT_NAME "SonicEraserRecomp"
 )
-
-# Optional local icon: used only if app.ico exists (not tracked in git)
-if(WIN32 AND EXISTS "${CMAKE_CURRENT_LIST_DIR}/app.ico")
-    file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/app.rc" "1 ICON \"${CMAKE_CURRENT_LIST_DIR}/app.ico\"\n")
-    target_sources(SonicEraserRecomp PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/app.rc")
-endif()
