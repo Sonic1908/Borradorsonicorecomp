@@ -1,0 +1,5 @@
+# Destino que la ROM escribe en $FFFBF2 (codigo en $02001A). Prologo MOVEM, final RTE.
+[functions]
+extra = [
+  0x021D88
+]

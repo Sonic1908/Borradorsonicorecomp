@@ -1,0 +1,8 @@
+[game]
+output_prefix = "sonic_eraser"
+discovery_files = ["trampoline_candidates.toml", "irq_vector_entries.toml"]
+
+[ram_layout]
+initial_ssp = 0x00FFFF70
+vbla_stack = 0x00FFFF70
+intr_stack = 0x00FFFF70

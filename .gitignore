@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/README.md
+!/CMakeLists.txt
+!/vcpkg.json
+!/vcpkg-configuration.json
+!/game.toml
+!/irq_vector_entries.toml
+!/trampoline_candidates.toml
+!/*.c
+!/*.h
+!/patches/
