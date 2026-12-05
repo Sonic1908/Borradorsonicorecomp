@@ -20,7 +20,7 @@ This repository contains no ROM and no generated game code. Non-commercial use o
 ## Building
 
 1. Inside `workspace`, clone this repository:
-   `git clone <this repository URL> sonic-eraser`
+   `git clone [<this repository URL>](https://github.com/Sonic1908/Borradorsonicorecomp) sonic-eraser`
 2. Clone the engine:
    `git clone https://github.com/mstan/segagenesisrecomp`
 3. In the engine folder:
