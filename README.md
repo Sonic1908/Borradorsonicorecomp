@@ -43,6 +43,7 @@ This repository contains no ROM and no generated game code. Non-commercial use o
 ## Credits
 
 Built on segagenesisrecomp by mstan and contributors (PolyForm Noncommercial 1.0.0).
+Metal Overlord of  the boxart.
 
 ## Optional start menu (v1.1.0)
 Clone https://github.com/RetroPortingToolKit/recomp-ui next to this repository
