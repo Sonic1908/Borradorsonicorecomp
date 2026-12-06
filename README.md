@@ -48,4 +48,4 @@ Built on segagenesisrecomp by mstan and contributors (PolyForm Noncommercial 1.0
 Clone https://github.com/RetroPortingToolKit/recomp-ui next to this repository
 (folder name `recomp-ui`) at commit `41db92da418e48eebd8d6ff7bcbd83c87a219738` (MIT license).
 If it is present, the build includes a start menu (ROM picker, controls). If not, it builds without it.
-The menu has no cover art by default; you can put your own `boxart.tga` in `assets/img` next to the executable.
+The release ZIP includes a cover image at assets/img/boxart.tga; replace it with your own if you prefer. The source repository does not include it.
