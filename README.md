@@ -43,3 +43,9 @@ This repository contains no ROM and no generated game code. Non-commercial use o
 ## Credits
 
 Built on segagenesisrecomp by mstan and contributors (PolyForm Noncommercial 1.0.0).
+
+## Optional start menu (v1.1.0)
+Clone https://github.com/RetroPortingToolKit/recomp-ui next to this repository
+(folder name `recomp-ui`) at commit `41db92da418e48eebd8d6ff7bcbd83c87a219738` (MIT license).
+If it is present, the build includes a start menu (ROM picker, controls). If not, it builds without it.
+The menu has no cover art by default; you can put your own `boxart.tga` in `assets/img` next to the executable.
