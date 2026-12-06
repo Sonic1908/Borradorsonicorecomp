@@ -108,3 +108,14 @@ genesisrecomp_runner_target(SonicEraserRecomp)
 set_target_properties(SonicEraserRecomp PROPERTIES
     OUTPUT_NAME "SonicEraserRecomp"
 )
+
+# Optional start menu (ROM picker, controls) from recomp-ui, if it is next to this repo
+set(RECOMP_UI_ROOT "${CMAKE_CURRENT_LIST_DIR}/../recomp-ui" CACHE PATH "recomp-ui location")
+if(EXISTS "${RECOMP_UI_ROOT}/cmake/recomp_ui.cmake")
+    include("${RECOMP_UI_ROOT}/cmake/recomp_ui.cmake")
+elseif(EXISTS "${RECOMP_UI_ROOT}/recomp_ui.cmake")
+    include("${RECOMP_UI_ROOT}/recomp_ui.cmake")
+endif()
+if(COMMAND recomp_target_launcher_ui)
+    recomp_target_launcher_ui(SonicEraserRecomp CONSOLE genesis)
+endif()
